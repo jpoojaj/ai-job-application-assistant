@@ -1,5 +1,7 @@
 # 🎯 AI Job Application Assistant
 
+**Live demo:** https://pooja-ai-job-assistant.streamlit.app/
+
 Paste a job description, upload your resume, and get:
 
 - **Fit score (0-100)** from skill and keyword overlap, works with no API key
