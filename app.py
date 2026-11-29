@@ -4,6 +4,7 @@ from scoring import score
 import llm
 
 st.set_page_config(page_title="AI Job Application Assistant", page_icon="🎯", layout="wide")
+st.markdown("""<style>.stApp::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:999990;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='220'><text x='20' y='130' transform='rotate(-24 180 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' fill='%23808080' fill-opacity='0.15'>Pooja J %C2%B7 jpoojaj.github.io</text></svg>")}</style>""", unsafe_allow_html=True)
 st.markdown("""<style>
 .hero{padding:2rem;border-radius:18px;background:linear-gradient(135deg,#6C5CE7,#00B8D4);color:white;margin-bottom:1.5rem}
 .hero h1{margin:0;font-size:2.2rem}.hero p{margin:.4rem 0 0;opacity:.95}
