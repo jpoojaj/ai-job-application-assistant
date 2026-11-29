@@ -4,7 +4,7 @@ from scoring import score
 import llm
 
 st.set_page_config(page_title="AI Job Application Assistant", page_icon="🎯", layout="wide")
-st.markdown("""<style>.stApp::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:999990;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='270'><text x='20' y='150' transform='rotate(-24 260 135)' font-family='Arial,sans-serif' font-size='18' font-weight='700' fill='%23333333' fill-opacity='0.38'>DEMO ONLY %C2%B7 Pooja J %C2%B7 jpoojaj.github.io</text></svg>")}</style>""", unsafe_allow_html=True)
+st.markdown("""<style>.stApp::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:999990;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='270'><text x='20' y='150' transform='rotate(-24 260 135)' font-family='Arial,sans-serif' font-size='18' font-weight='700' fill='%23333333' fill-opacity='0.38'>ProjectKits %C2%B7 For demo purposes only</text></svg>")}</style>""", unsafe_allow_html=True)
 st.markdown("""<style>
 .hero{padding:2rem;border-radius:18px;background:linear-gradient(135deg,#6C5CE7,#00B8D4);color:white;margin-bottom:1.5rem}
 .hero h1{margin:0;font-size:2.2rem}.hero p{margin:.4rem 0 0;opacity:.95}
@@ -13,7 +13,7 @@ st.markdown("""<style>
 .pjwm{position:fixed;bottom:14px;right:16px;z-index:9999;background:rgba(15,20,36,.82);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(255,255,255,.25);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
 </style>
 <div class="hero"><h1>🎯 AI Job Application Assistant</h1>
-<p>Paste a job description. Get a fit score, skill gaps, tailored resume bullets and a cover letter. · Built by Pooja J</p></div><div class="pjwm">Pooja J · jpoojaj.github.io</div>""",
+<p>Paste a job description. Get a fit score, skill gaps, tailored resume bullets and a cover letter. · Built by Pooja J</p></div><div class="pjwm">ProjectKits · For demo purposes only</div>""",
 unsafe_allow_html=True)
 
 with st.sidebar:
