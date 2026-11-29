@@ -9,9 +9,10 @@ st.markdown("""<style>
 .hero h1{margin:0;font-size:2.2rem}.hero p{margin:.4rem 0 0;opacity:.95}
 .pill{display:inline-block;padding:.2rem .7rem;margin:.15rem;border-radius:999px;font-size:.85rem}
 .ok{background:#00b89433;color:#55efc4}.miss{background:#d6303133;color:#ff7675}
+.pjwm{position:fixed;bottom:14px;right:16px;z-index:9999;background:rgba(15,20,36,.82);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(255,255,255,.25);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
 </style>
 <div class="hero"><h1>🎯 AI Job Application Assistant</h1>
-<p>Paste a job description. Get a fit score, skill gaps, tailored resume bullets and a cover letter.</p></div>""",
+<p>Paste a job description. Get a fit score, skill gaps, tailored resume bullets and a cover letter. · Built by Pooja J</p></div><div class="pjwm">Pooja J · jpoojaj.github.io</div>""",
 unsafe_allow_html=True)
 
 with st.sidebar:
